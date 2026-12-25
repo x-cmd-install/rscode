@@ -14,15 +14,15 @@ x install rscode
 
 ## Code insight
 
-Total: **827,530** lines of code across **2170** files in the top 5 languages.
+Total: **836,128** lines of code across **2179** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 607,835 | 14,409 | 55,703 | 1570 |
-| Json | 196,924 | 0 | 0 | 396 |
-| JavaScript | 6,351 | 182 | 299 | 91 |
-| TypeScript | 6,019 | 286 | 448 | 91 |
-| Python | 2,655 | 82 | 377 | 22 |
+| Rust | 614,015 | 14,597 | 56,147 | 1572 |
+| Json | 198,427 | 0 | 0 | 399 |
+| JavaScript | 6,994 | 206 | 336 | 93 |
+| TypeScript | 6,289 | 288 | 482 | 93 |
+| Python | 2,656 | 82 | 377 | 22 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **827,530** lines of code across **2170** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.151.0.5` (2026-12-21)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 - **Assets in release**: 29
 
 ## Popularity
 
-- **Stars**: 15,619 · **Forks**: 989 · **Open issues**: 854 · **Contributors**: 153
+- **Stars**: 15,963 · **Forks**: 1,022 · **Open issues**: 884 · **Contributors**: 155
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 631 · **Open PRs**: 120 · **Closed issues**: 553 · **Open issues**: 301 · **Commits**: 175752
+- **Releases**: 13 · **Merged PRs**: 652 · **Open PRs**: 131 · **Closed issues**: 564 · **Open issues**: 320 · **Commits**: 175773
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 13 | 631 | 120 | 553 | 301 | 3327 |
-| last60d | 2026-10-25 | 13 | 631 | 120 | 553 | 301 | 4176 |
-| 90d | 2026-09-25 | 13 | 631 | 120 | 553 | 301 | 4176 |
-| last180d | 2026-06-27 | 13 | 631 | 120 | 553 | 301 | 4176 |
-| 360d | 2025-12-29 | 13 | 631 | 120 | 553 | 301 | 4176 |
-| last720d | 2025-01-03 | 13 | 631 | 120 | 553 | 301 | 47327 |
+| 30d | 2026-11-25 | 13 | 652 | 131 | 564 | 320 | 3353 |
+| last60d | 2026-10-26 | 13 | 652 | 131 | 564 | 320 | 4202 |
+| 90d | 2026-09-26 | 13 | 652 | 131 | 564 | 320 | 4202 |
+| last180d | 2026-06-28 | 13 | 652 | 131 | 564 | 320 | 4202 |
+| 360d | 2025-12-30 | 13 | 652 | 131 | 564 | 320 | 4202 |
+| last720d | 2025-01-04 | 13 | 652 | 131 | 564 | 320 | 47346 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for rscode lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:09:14Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:07:44Z._
