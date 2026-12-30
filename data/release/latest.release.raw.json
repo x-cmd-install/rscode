@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 346,
       "digest": "sha256:6c76f012cdb79dd015a0e05a33ca79355a50a695db01b6ee5e65bca65ac7dffb",
-      "download_count": 29107,
+      "download_count": 45570,
       "created_at": "2026-12-26T15:55:04Z",
       "updated_at": "2026-12-26T15:55:05Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/darwin-arm64.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 344,
       "digest": "sha256:609cc5ae96a79325a333e0301c9704a5651082444ce92f1102b1eb24c4fc3e90",
-      "download_count": 1376,
+      "download_count": 2125,
       "created_at": "2026-12-26T15:55:05Z",
       "updated_at": "2026-12-26T15:55:06Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/darwin-x64.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 348,
       "digest": "sha256:20f0280d83df07ad649c6a066086c962e3350cf46f4e06fd3804ba9d05885b36",
-      "download_count": 204,
+      "download_count": 321,
       "created_at": "2026-12-26T15:55:07Z",
       "updated_at": "2026-12-26T15:55:07Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/linux-arm64.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 346,
       "digest": "sha256:0b65641d439538fa339fa53c0ef9c663bdb9591a7d9116354135253a10d57bc4",
-      "download_count": 10033,
+      "download_count": 15180,
       "created_at": "2026-12-26T15:55:07Z",
       "updated_at": "2026-12-26T15:55:08Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/linux-x64.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 125011568,
       "digest": "sha256:a36cefce12a8be538d8be00d2cd1e573293170307565587dd6d120c59422941d",
-      "download_count": 1092,
+      "download_count": 1420,
       "created_at": "2026-12-26T15:41:23Z",
       "updated_at": "2026-12-26T15:44:27Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-darwin-arm64.dmg"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 144142255,
       "digest": "sha256:c4923648e276e00bcb4942754e9f2ee3308082ee6b73511ddc4e9058403d2c67",
-      "download_count": 6449,
+      "download_count": 7821,
       "created_at": "2026-12-26T15:41:23Z",
       "updated_at": "2026-12-26T15:44:45Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-darwin-arm64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 133648043,
       "digest": "sha256:73fda05c75f19ad36c4c6a638189406841825d261feb0e9a5e8d5c5be28295f4",
-      "download_count": 279,
+      "download_count": 378,
       "created_at": "2026-12-26T15:41:23Z",
       "updated_at": "2026-12-26T15:44:27Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-darwin-x64.dmg"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 154341459,
       "digest": "sha256:939f0a12ae4e817a4404c46ac4861558f975b6bf528dd33232390074537e1fde",
-      "download_count": 620,
+      "download_count": 841,
       "created_at": "2026-12-26T15:41:23Z",
       "updated_at": "2026-12-26T15:45:19Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-darwin-x64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 223779336,
       "digest": "sha256:186d408031018d24cc9bffbe0eac50a80c3d13506060dfa2967acd831aa7d400",
-      "download_count": 97,
+      "download_count": 117,
       "created_at": "2026-12-26T15:41:23Z",
       "updated_at": "2026-12-26T15:50:01Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-arm64.AppImage"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 382684,
       "digest": "sha256:031d56129adca80c866e3f59790ab2436b033d8ed77f80e39adfb7bf05c20475",
-      "download_count": 14,
+      "download_count": 17,
       "created_at": "2026-12-26T15:44:27Z",
       "updated_at": "2026-12-26T15:44:28Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-arm64.AppImage.zsync"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 108974480,
       "digest": "sha256:8c52114c6c869a78663eba54b51f59c7b0128e423664007981ad512af84d5ced",
-      "download_count": 120,
+      "download_count": 148,
       "created_at": "2026-12-26T15:44:28Z",
       "updated_at": "2026-12-26T15:46:41Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-arm64.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 107270320,
       "digest": "sha256:d0b8e650839a355c08baeb1ab9c28d1237119c9ccbe073c5b38a7e220490e96e",
-      "download_count": 13,
+      "download_count": 22,
       "created_at": "2026-12-26T15:44:29Z",
       "updated_at": "2026-12-26T15:46:31Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-arm64.flatpak"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 153402907,
       "digest": "sha256:a1ce5445f2cf1a84a1cc32054485dda2898924bef56e86fe6026aac080e1b0b2",
-      "download_count": 88,
+      "download_count": 119,
       "created_at": "2026-12-26T15:44:47Z",
       "updated_at": "2026-12-26T15:47:33Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-arm64.pacman"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 161131854,
       "digest": "sha256:ddba965c6d688278cd4cace1ed514417ca35bf22489f66606ef2a35bd1375036",
-      "download_count": 25,
+      "download_count": 36,
       "created_at": "2026-12-26T15:45:20Z",
       "updated_at": "2026-12-26T15:48:18Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-arm64.rpm"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 178270208,
       "digest": "sha256:7ef9f3237cea7a16d92769007c9b824d88f537c44381fedd82a50a756cb16a93",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-26T15:46:32Z",
       "updated_at": "2026-12-26T15:49:35Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-arm64.snap"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 160354935,
       "digest": "sha256:c9e79bc1fea6a7471c1d5ea17d3b865153721afa3587636dd7906505e4dd6516",
-      "download_count": 76,
+      "download_count": 107,
       "created_at": "2026-12-26T15:46:42Z",
       "updated_at": "2026-12-26T15:49:23Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-arm64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 232618488,
       "digest": "sha256:ebbd1751190905ffeedc9ebd03e3d43e48334c10611b4db7fcbadbc52ed2b373",
-      "download_count": 1235,
+      "download_count": 1671,
       "created_at": "2026-12-26T15:47:33Z",
       "updated_at": "2026-12-26T15:51:34Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-x64.AppImage"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 397786,
       "digest": "sha256:8c5741a05d68c5250347979f65bd51df882004e19e11cf76fd3b0816f21db74c",
-      "download_count": 386,
+      "download_count": 552,
       "created_at": "2026-12-26T15:48:19Z",
       "updated_at": "2026-12-26T15:48:20Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-x64.AppImage.zsync"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 119728056,
       "digest": "sha256:fc49bdb1a57101d29990f991225127c30f6e3956d538aca0103ea7496957a71b",
-      "download_count": 1404,
+      "download_count": 1871,
       "created_at": "2026-12-26T15:48:21Z",
       "updated_at": "2026-12-26T15:50:20Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-x64.deb"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 118309792,
       "digest": "sha256:d850ff168a54c6e768853bf2f88dc8e0f2e3860c0333d38d236404fa1f213491",
-      "download_count": 151,
+      "download_count": 209,
       "created_at": "2026-12-26T15:49:23Z",
       "updated_at": "2026-12-26T15:51:55Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-x64.flatpak"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 159219509,
       "digest": "sha256:61a787909c1fac89526d7d68d40872868ddef26b033fa19a431d3a4d9628012d",
-      "download_count": 450,
+      "download_count": 604,
       "created_at": "2026-12-26T15:49:35Z",
       "updated_at": "2026-12-26T15:53:03Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-x64.pacman"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 166898028,
       "digest": "sha256:7334320684651310e13dd64a284f1d40b3cec0d2b44067a2a8533f40601124d3",
-      "download_count": 401,
+      "download_count": 518,
       "created_at": "2026-12-26T15:50:02Z",
       "updated_at": "2026-12-26T15:54:13Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-x64.rpm"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 183980032,
       "digest": "sha256:7bdde489680adfecbb8f34453e5f9e7e5910d79bbc4ba5765748074daad45651",
-      "download_count": 39,
+      "download_count": 52,
       "created_at": "2026-12-26T15:50:21Z",
       "updated_at": "2026-12-26T15:55:03Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-x64.snap"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 166446642,
       "digest": "sha256:e1436de5e958bd32ff80496aff826d7d4e5cdbf42897a25ee2b7ca8841252b5a",
-      "download_count": 433,
+      "download_count": 590,
       "created_at": "2026-12-26T15:51:34Z",
       "updated_at": "2026-12-26T15:55:29Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-linux-x64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 179801446,
       "digest": "sha256:837ab9af31c6e8f5157879b7ec904e8b88bcd01a4453ccdedb986e0ab5675143",
-      "download_count": 1499,
+      "download_count": 2044,
       "created_at": "2026-12-26T15:51:56Z",
       "updated_at": "2026-12-26T15:55:59Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-win32-x64.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 124767840,
       "digest": "sha256:ea2e7dcb8612db01fdad8df9e87da52155e7057e7518f4028b20e4e457d954ae",
-      "download_count": 1850,
+      "download_count": 2589,
       "created_at": "2026-12-26T15:53:04Z",
       "updated_at": "2026-12-26T15:56:06Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCodeSystemSetup-x64-1.151.0.6.exe"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 124767752,
       "digest": "sha256:19aa45888bb46f33b918d623abf433cc4999b40441ef12fc6cfe98ed9d546535",
-      "download_count": 8967,
+      "download_count": 11918,
       "created_at": "2026-12-26T15:54:14Z",
       "updated_at": "2026-12-26T15:56:08Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCodeUserSetup-x64-1.151.0.6.exe"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 346,
       "digest": "sha256:d3019385e74f1bb49e51b8d9542c32f31f995b3b42a4b7cda680c05c63e9df6b",
-      "download_count": 22981,
+      "download_count": 35100,
       "created_at": "2026-12-26T15:55:08Z",
       "updated_at": "2026-12-26T15:55:09Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/win32-x64-user.json"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 343,
       "digest": "sha256:246a8f8d12281666715cf6582a11a993a64853ce61824628d4a6dd3a78e8126c",
-      "download_count": 6697,
+      "download_count": 10517,
       "created_at": "2026-12-26T15:55:10Z",
       "updated_at": "2026-12-26T15:55:10Z",
       "browser_download_url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/win32-x64.json"
